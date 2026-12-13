@@ -1,4 +1,4 @@
 ## Welcome to The Backend Project! 👋
 
-* [Code](https://github.com/the-backend-project)
-* [Documentation](https://the-backend-project.github.io/tits/)
+* [The code](https://github.com/the-backend-project/backend)
+* [The documentation](https://the-backend-project.github.io/backend/)
